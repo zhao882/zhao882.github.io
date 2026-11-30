@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Homepage</title>
+<title>Homepage</title><!-- ✏️ 浏览器标签页标题 -->
 <style>
 /* ============================================================
    主题变量：时间定基础色调，天气定叠加氛围
@@ -138,8 +138,10 @@ footer{
 
 <nav>
   <div class="nav-inner">
-    <div class="logo">Your Name</div>
+    <!-- ✏️ 左上角名字/Logo -->
+    <div class="logo">赵季安</div>
     <div class="nav-links">
+      <!-- 注意：#about 这类锚点不要改，只改 > 后面显示的文字 -->
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
       <a href="#links">Links</a>
@@ -151,6 +153,7 @@ footer{
 
 <main class="wrap">
   <header class="hero">
+    <!-- 问候语默认值，打开后由 JS 按时间自动替换，一般不用改 -->
     <div class="greeting" id="greeting">你好</div>
     <div class="clock" id="clock">--:--:--</div>
     <div class="weather-badge" id="weatherBadge" style="visibility:hidden">
@@ -161,21 +164,25 @@ footer{
   </header>
 
   <section id="about">
+    <!-- ✏️ 板块标题 + 自我介绍正文 -->
     <h2>About</h2>
     <div class="card"><p>在这里写一段简单的自我介绍。</p></div>
   </section>
 
   <section id="projects">
+    <!-- ✏️ 项目卡片：h3 是项目名，p 是描述；要加项目就复制一整张 card -->
     <h2>Projects</h2>
     <div class="card"><h3>项目一</h3><p>项目描述。</p></div>
     <div class="card"><h3>项目二</h3><p>项目描述。</p></div>
   </section>
 
   <section id="links">
+    <!-- ✏️ a 标签：href="" 里放链接地址，>GitHub< 是显示文字 -->
     <h2>Links</h2>
     <div class="card"><p><a href="#">GitHub</a></p></div>
   </section>
 
+  <!-- ✏️ 页脚小字 -->
   <footer><p>Powered by GitHub Pages</p></footer>
 </main>
 
@@ -189,6 +196,7 @@ function timePhase(h){
   if (h >= 17 && h < 20) return "dusk";
   return "night";
 }
+/* ✏️ 各时段问候语，想换措辞改这里的中文即可 */
 function greetingText(phase){
   return { morning:"早上好", day:"下午好", dusk:"黄昏好", night:"晚上好" }[phase];
 }
@@ -197,9 +205,11 @@ function greetingText(phase){
    2. 天气：Open-Meteo（免费、无需 key）
       定位失败 → 默认南京；接口失败 → 只保留时间主题
    ============================================================ */
+/* ✏️ 默认城市：lat 纬度 / lon 经度 / name 显示名，定位被拒时用这个 */
 const DEFAULT_COORD = { lat: 32.06, lon: 118.80, name: "南京" };
 
 // WMO weather code → {类别, 中文, 图标}
+/* ✏️ 数组第二项是天气中文描述，第三项是 emoji 图标，想改这里 */
 const WMO = {
   0:  ["clear",  "晴",       "☀️"],
   1:  ["cloudy", "大致晴",   "🌤️"],

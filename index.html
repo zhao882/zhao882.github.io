@@ -2,28 +2,104 @@
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
-    <title>zhao882 | 个人主页</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
     <style>
-        body{max-width:800px;margin:40px auto;padding:0 20px;font-family:system-ui}
-        h1{color:#222}
-        .item{margin:12px 0;padding:12px;border:1px solid #eee;border-radius:8px}
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: system-ui, sans-serif;
+            background: #f6f8fa;
+            color: #24292f;
+            line-height: 1.7;
+        }
+        .wrap {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 24px;
+        }
+        header {
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 24px;
+            margin-bottom: 40px;
+        }
+        h1 {
+            font-size: 2rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+        .tip {
+            color: #656d76;
+        }
+        section {
+            margin-bottom: 36px;
+        }
+        h2 {
+            font-size: 1.25rem;
+            border-left: 4px solid #4096ff;
+            padding-left: 10px;
+            margin-bottom: 16px;
+        }
+        .box {
+            background: #fff;
+            padding: 20px 22px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+        }
+        footer {
+            margin-top: 70px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            text-align: center;
+            color: #888;
+            font-size: 0.9rem;
+        }
+        a {
+            color: #4096ff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
     </style>
 </head>
 <body>
-    <h1>你的名字</h1>
-    <p>电子信息工程 | 本科生</p>
-    <p>邮箱：xxx@shturl.</p>
-    <hr>
-    <h3>项目</h3>
-    <div class="item">
-        <b>RF-Diffusion</b>
-        <p>通信信号修复，1D U-Net + FiLM</p>
-    </div>
-    <div class="item">
-        <b>其他项目</b>
-        <p>在这里写描述</p>
-    </div>
-    <h3>简历</h3>
-    <p><a href="你的简历pdf链接">简历PDF</a></p>
+<div class="wrap">
+    <header>
+        <h1>Your Name</h1>
+        <div class="tip">Personal Homepage</div>
+    </header>
+
+    <section>
+        <h2>About</h2>
+        <div class="box">
+            <p>在这里写简介</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Projects</h2>
+        <div class="box">
+            <p>项目1</p>
+        </div>
+        <div class="box" style="margin-top:12px">
+            <p>项目2</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Links</h2>
+        <div class="box">
+            <p><a href="#">GitHub</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>Powered by GitHub Pages</p>
+    </footer>
+</div>
 </body>
 </html>
